@@ -10,7 +10,7 @@ it, and how to change it for yourself. The numbers themselves are in
 - [Hats](Hats): one agent, a hat per job, and why.
 - [Working agreements](Working-agreements): the few hundred words every session gets.
 - [Hooks](Hooks): what runs without the model deciding to.
-- [Commands](Commands): `hat`, `duck`, `grill`, `challenge`, `eli5`, `tldr`, `handoff`, `miss`.
+- [Commands](Commands): `hat`, `drive`, `duck`, `grill`, `challenge`, `eli5`, `tldr`, `handoff`, `miss`.
 - [Other coding agents](Agents): what installs where, and what is verified.
 
 ## Playbooks, by hat
