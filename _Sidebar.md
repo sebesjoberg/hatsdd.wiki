@@ -3,6 +3,7 @@
 - [agents](Agents)
 - [commands](Commands)
 - [driving](Driving)
+- [extending](Extending)
 - [hats](Hats)
 - [hooks](Hooks)
 - [thinking](Thinking)
