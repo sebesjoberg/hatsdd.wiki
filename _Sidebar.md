@@ -12,6 +12,7 @@
 **Playbooks**
 
 - [backport](Playbook-backport)
+- [enforce](Playbook-enforce)
 - [finish](Playbook-finish)
 - [investigate](Playbook-investigate)
 - [new-playbook](Playbook-new-playbook)

@@ -32,8 +32,8 @@ it, and how to change it for yourself. The numbers themselves are in
 
 Some parts belong to no hat and apply under all of them: the
 [working agreements](Working-agreements), the [hooks](Hooks), the [commands](Commands),
-and two playbooks that maintain the method itself, [reflect](Playbook-reflect) and
-[new-playbook](Playbook-new-playbook).
+and three playbooks that maintain the method itself: [reflect](Playbook-reflect),
+[enforce](Playbook-enforce) and [new-playbook](Playbook-new-playbook).
 
 ## How to read the evidence lines
 
