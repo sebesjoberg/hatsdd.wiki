@@ -9,8 +9,8 @@ it, and how to change it for yourself. The numbers themselves are in
 - [The thinking behind hatsdd](Thinking): why there are so few rules.
 - [Hats](Hats): one agent, a hat per job, and why.
 - [Who drives](Driving): you in the loop by default, and handing over the driver's seat.
-- [Extending playbooks](Extending): change one step with a skill of your own, or replace a
-  playbook.
+- [Extending playbooks](Extending): change one step with a plain skill of your own, or
+  replace a playbook.
 - [Working agreements](Working-agreements): the few hundred words every session gets.
 - [Hooks](Hooks): what runs without the model deciding to.
 - [Commands](Commands): `hat`, `drive`, `duck`, `grill`, `challenge`, `eli5`, `tldr`, `handoff`, `miss`.
